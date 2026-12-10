@@ -1,0 +1,28 @@
+{
+  "accounts": [],
+  "arrivalOrder": [],
+  "customDrinks": [
+    {
+      "id": "31fd1dfa-5734-48c4-b631-db8ec8fc1dd7",
+      "name": "NTM",
+      "detail": "jrigole",
+      "emoji": "🍹"
+    }
+  ],
+  "drinkAvailability": {
+    "eau": true,
+    "limonade": true,
+    "cola": true,
+    "jus": true,
+    "mocktail": true,
+    "cocktail": true,
+    "31fd1dfa-5734-48c4-b631-db8ec8fc1dd7": true
+  },
+  "orders": [],
+  "game": {
+    "currentRound": null,
+    "history": []
+  },
+  "activities": [],
+  "nextActivityId": null
+}

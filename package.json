@@ -1,0 +1,10 @@
+{
+  "name": "anniversaire-en-fete",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site de fete synchronise avec comptes, bar, arrivees, jeu musical et activites.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
